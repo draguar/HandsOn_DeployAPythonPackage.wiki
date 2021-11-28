@@ -6,6 +6,4 @@ Start by selecting the python project you will deploy during this hands-on. It c
 
 # Docstrings
 
-Check out the three main docstring styles:
-* [Google](https://github.com/google/styleguide/blob/gh-pages/pyguide.md#38-comments-and-docstrings)
-* [Numpy](https://numpydoc.readthedocs.io/en/latest/format.html)
+Search some guides and examples for the three main docstring styles for Python: ReStrctured Text, Google and Numpy. Choose one of them and write docstrings for each module and function (and eventual class) of your package. Try to explore the formatting possibilities: add hyperlinks, math equations...
