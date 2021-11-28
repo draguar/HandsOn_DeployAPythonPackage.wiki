@@ -7,8 +7,8 @@ Install sphinx and run `sphinx-quickstart` to setup your documentation source. D
 You should obtain: 
 * an empty `build` directory, where generated html documentation files will be placed
 * a `source` directory containing:
-** an empty `_static` sub-directory where files other than code (e.g., images) should be placed
-** an empty `_templates` sub-directory
-** A Python configuration file `conf.py` 
-** Your documentation's main page source file `index.rst`
-** The `Makefile` to generate your html documentation page
+    * an empty `_static` sub-directory where files other than code (e.g., images) should be placed
+    * an empty `_templates` sub-directory
+    * A Python configuration file `conf.py` 
+    * Your documentation's main page source file `index.rst`
+    * The `Makefile` to generate your html documentation page
