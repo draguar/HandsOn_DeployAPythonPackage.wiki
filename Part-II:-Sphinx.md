@@ -14,7 +14,7 @@ You should obtain:
 * the `Makefile` to generate your html documentation page
 
 # Build your documentation
-Run `make html` in a terminal from within `source` subdirectory. This should build your html documentation, which you can pen in a web browser. The next time you want to build your documentation, make sure to precede `make html` by an execution of `make clean` to clean the `build` folder.
+Run `make html` in a terminal. This should build your html documentation, which you can pen in a web browser. The next time you want to build your documentation, make sure to precede `make html` by an execution of `make clean` to clean the `build` folder.
 
 # Customize your documentation
 Searching for the ReStructured Text syntax and browsing sphinx website for more information, make sure you understand `index.rst`. Then, create a new `.rst` source file containing your documentation introduction, and add it to `index.rst` table of content. Build your html documentation to make sure your intro appears in it. Then, try adding an image (which you'll place in `_static`) to your introduction, and try to customize your doc's theme. Re-build the html documentation to make sure everything works as intended.
