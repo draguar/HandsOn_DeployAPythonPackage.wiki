@@ -27,4 +27,4 @@ Browsing sphinx tutorials and information about `sphinx-apidoc` script, add auto
 # Github pages
 Publish your html documentation to github pages, and add a link to it in your README. You can explore github documentation to find more information about how to do so, or try to follow your intuition in the `Pages` tab of your repository's `Settings` page.
 
-If everything appears as you want on github pages, you can go on with [[Part III: PyPI]]
+If everything appears as you want on github pages, you can go on with [[Part III: PyPI]].
