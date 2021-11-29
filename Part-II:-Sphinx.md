@@ -2,7 +2,7 @@ We will now discover how to automatically create a documentation for a python pa
 
 # Install and launch sphinx
 
-Install sphinx and run `sphinx-quickstart` to setup your documentation source. It is generally good practice to avoid running this quickstart at your repository's root, you should rather create a `docs` folder first. Do not hesitate to refer to [Sphinx website](https://www.sphinx-doc.org/en/master/index.html) for more information on how to install and get started with it. When asked by the quickstart script, enable autodoc, coverage, doctest, mathjax, ifconfig, viewcode and githubpages extensions, and choose to create a Makefile.
+Install sphinx and run `sphinx-quickstart` to setup your documentation source. It is generally good practice to avoid running this quickstart at your repository's root, you should rather create a `docs` folder first. Do not hesitate to refer to [Sphinx website](https://www.sphinx-doc.org/en/master/index.html) for more information on how to install and get started with it. If asked by the quickstart script, enable autodoc, coverage, doctest, mathjax, ifconfig, viewcode and githubpages extensions, and choose to create a Makefile.
 
 You should obtain: 
 * an empty `build` directory, where generated html documentation files will be placed
