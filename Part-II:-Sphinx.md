@@ -11,7 +11,7 @@ You should obtain:
     * an empty `_templates` sub-directory
     * a Python configuration file `conf.py` 
     * your documentation's main page source file `index.rst`
-    * the `Makefile` to generate your html documentation page
+* the `Makefile` to generate your html documentation page
 
 # Build your documentation
 Run `make html` in a terminal from within `source` subdirectory. This should build your html documentation, which you can pen in a web browser. The next time you want to build your documentation, make sure to precede `make html` by an execution of `make clean` to clean the `build` folder.
