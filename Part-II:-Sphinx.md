@@ -24,8 +24,8 @@ To parse your docstrings, Sphinx will need a few extensions. Open `conf.py` and 
 
 Browsing sphinx tutorials and information about `sphinx-apidoc` script, add automatic documentation of your package to your documentation (and rebuild the html doc to check it worked properly).
 
-<details>
-  <summary>## Step-by-step</summary>
+## Step-by-step
+<details><summary>Expand</summary>
 * Install required extensions:
      ```bash
      pip install recommonmark sphinxcontrib-napoleon
