@@ -79,12 +79,12 @@ git push
 * Github pages uses Jekyll, a static site generator, which does not build folders that start with an underscore. This could cause problems, for instance if you put images in `_static`. To bypass this behavior, indicate that you don't want github pages to use Jekyll by adding an empty `.nojekyll` file in your `docs` directory:
 ```bash
 touch docs/.nojekyll
-git add .nojekyll
+git add docs/.nojekyll
 git commit -m "bypass gh-pages jekyll"
 git push
 ```
 
-* You now only need to setup github pages for your repository. On github, go to `Settings`, find the `Pages` section, and select your documentation souce, for instance your `main` branch and `docs` folder. You should see a link to your github pages appear, you can copy it to your README or anywhere you want to share it.
+* The only thing left is to setup github pages for your repository. On github, go to `Settings`, find the `Pages` section, and select your documentation souce, for instance your `main` branch and `docs` folder. You should see a link to your github pages appear, you can copy it to your README or anywhere you want to share it.
 
 </details>
 
