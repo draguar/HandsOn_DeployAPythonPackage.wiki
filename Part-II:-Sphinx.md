@@ -24,7 +24,8 @@ To parse your docstrings, Sphinx will need a few extensions. Open `conf.py` and 
 
 Browsing sphinx tutorials and information about `sphinx-apidoc` script, add automatic documentation of your package to your documentation (and rebuild the html doc to check it worked properly).
 
-## Step-by-step
+<details>
+  <summary>## Step-by-step</summary>
 * Install required extensions:
      ```bash
      pip install recommonmark sphinxcontrib-napoleon
@@ -57,6 +58,7 @@ Browsing sphinx tutorials and information about `sphinx-apidoc` script, add auto
     make clean; make html
     ```
 * Check that everything is as you expected.
+</details>
 
 # Github pages
 Publish your html documentation to github pages, and add a link to it in your README. You can explore github documentation to find more information about how to do so, or try to follow your intuition in the `Pages` tab of your repository's `Settings` page.
