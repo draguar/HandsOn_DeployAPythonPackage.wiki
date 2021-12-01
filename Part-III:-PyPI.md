@@ -9,5 +9,4 @@ Still refering to [Python's doc](https://docs.python.org/2/distutils/sourcedist.
 # Distribute on PyPI
 To make your package available, upload it to the test instance of PyPI, [following Python's packaging tutorial](https://packaging.python.org/tutorials/packaging-projects/). Then, install it from there and try importing it from a Python shell whose working directory is not your package directory.
 
-# Conclusion
-Congratulations, you have deployed your Python package. You can register an account to the "real" instance of PypI and deploy your project for good, if you whish to do so.
+Congratulations, you have deployed your Python package. You can register an account to the "real" instance of PypI and deploy your project for good, if you whish to do so. It's time for [Part IV: Docker](Part IV: Docker), where we'll see how to provide an environment satisfying all dependencies for the execution of this package. 
