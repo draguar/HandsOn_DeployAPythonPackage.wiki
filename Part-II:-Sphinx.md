@@ -41,7 +41,7 @@ Browsing sphinx tutorials and information about `sphinx-apidoc` script, add auto
     import path
     sys.path.insert(0, os.path.abspath('.'))
     ```
-* Your Python path is the list of directories that Python searches when it is asked to import a module. The last line above adds '.' to your Python path, which is the directory where your `conf.py` is placed (probably something like `docs/source`). But this is not where your python modules are, so you need to correct this path to indicate your modules (keep using relative paths, so that it still works on another PC). For instance, all my python modules are directly in my `src` directory, so this would correspond to changing this last line to
+* Your Python path is the list of directories that Python searches when it is asked to import a module. The last line above adds '.' to your Python path, which is the directory where your `conf.py` is placed (probably something like `docs/source`). But this is not where your python modules are, so you need to correct this path to indicate your modules (keep using relative paths, so that it will still work on another PC). For instance, all my python modules are directly in my `src` directory, so this would correspond to changing this last line to
     ```python
     sys.path.insert(0, os.path.abspath('../../src'))
     ```
@@ -74,9 +74,9 @@ git commit -m "added documentation for github pages"
 git push
 ```
 
-* You can Set up github pages to render an `index.html` file in a `docs` directory placed at your repository root. Unfortunately, you cannot ask it to render an index from a very customized path such as `docs/build/html/index.html`. To avoid the need to move all our built documentation, we will add an `index.html` file in our `docs` folder, and make it be a simple redirection to our true index. You can download or copy my `index.html` [here](https://github.com/draguar/HandsOn_DeployAPythonPackage/blob/main/docs/index.html), which does precisely that.
+* You can set up github pages to render an `index.html` file in a `docs` directory placed at your repository root. Unfortunately, you cannot ask it to render an index from a very customized path such as `docs/build/html/index.html`. To avoid the need to move all our built documentation, we will add an `index.html` file in our `docs` folder, and make it be a simple redirection to our true index. You can download or copy my `index.html` [here](https://github.com/draguar/HandsOn_DeployAPythonPackage/blob/main/docs/index.html), which does precisely that.
 
-* Github pages uses Jekyll, a static site generator, which does not build folders that start with an underscore, which could cause problems, for instance if you put images in your `_static`. To bypass this behavior, indicate that you don't want github pages to use Jekyll by adding an empty `.nojekyll` file in your `docs` directory:
+* Github pages uses Jekyll, a static site generator, which does not build folders that start with an underscore. This could cause problems, for instance if you put images in `_static`. To bypass this behavior, indicate that you don't want github pages to use Jekyll by adding an empty `.nojekyll` file in your `docs` directory:
 ```bash
 touch docs/.nojekyll
 git add .nojekyll
