@@ -26,8 +26,9 @@ Browsing sphinx tutorials and information about `sphinx-apidoc` script, add auto
 
 ## Step-by-step
 <details><summary>Expand</summary>
+
 * Install required extensions:
-     ```bash
+     ```sh
      pip install recommonmark sphinxcontrib-napoleon
      ```
 * Enable them in Sphinx `conf.py` by adding `'sphinx.ext.napoleon', 'recommonmark'` in the brackets of the line 
@@ -62,5 +63,30 @@ Browsing sphinx tutorials and information about `sphinx-apidoc` script, add auto
 
 # Github pages
 Publish your html documentation to github pages, and add a link to it in your README. You can explore github documentation to find more information about how to do so, or try to follow your intuition in the `Pages` tab of your repository's `Settings` page.
+
+## Step-by-step
+<details><summary>Expand</summary>
+
+* Github pages allows you to host your html documentation so that everyone can see it without the need to download your repository first. First, you will need to start tracking your html documentation on github. It is generally bad practice to track automatically generated files with git, but for github pages to be able to access and render your documentation, it will be a necessary evil.
+```bash
+git add docs/build/html
+git commit -m "added documentation for github pages"
+git push
+```
+
+* You can Set up github pages to render an `index.html` file in a `docs` directory placed at your repository root. Unfortunately, you cannot ask it to render an index from a very customized path such as `docs/build/html/index.html`. To avoid the need to move all our built documentation, we will add an `index.html` file in our `docs` folder, and make it be a simple redirection to our true index. You can download or copy my `index.html` [here](https://github.com/draguar/HandsOn_DeployAPythonPackage/blob/main/docs/index.html), which does precisely that.
+
+* Github pages uses Jekyll, a static site generator, which does not build folders that start with an underscore, which could cause problems, for instance if you put images in your `_static`. To bypass this behavior, indicate that you don't want github pages to use Jekyll by adding an empty `.nojekyll` file in your `docs` directory:
+```bash
+touch docs/.nojekyll
+git add .nojekyll
+git commit -m "bypass gh-pages jekyll"
+git push
+```
+
+* You now only need to setup github pages for your repository. On github, go to `Settings`, find the `Pages` section, and select your documentation souce, for instance your `main` branch and `docs` folder. You should see a link to your github pages appear, you can copy it to your README or anywhere you want to share it.
+
+</details>
+
 
 If everything appears as you want on github pages, you can go on with [[Part III: PyPI]].
