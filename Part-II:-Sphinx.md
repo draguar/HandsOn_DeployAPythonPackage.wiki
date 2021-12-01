@@ -25,25 +25,37 @@ To parse your docstrings, Sphinx will need a few extensions. Open `conf.py` and 
 Browsing sphinx tutorials and information about `sphinx-apidoc` script, add automatic documentation of your package to your documentation (and rebuild the html doc to check it worked properly).
 
 ## Step-by-step
-* Install required extensions
-    `pip install recommonmark sphinxcontrib-napoleon`
-* Enable them in Sphinx `conf.py` by adding `'sphinx.ext.napoleon', 'recommonmark'` in the brackets of the line `extensions = [ ]`
+* Install required extensions:
+     ```bash
+     pip install recommonmark sphinxcontrib-napoleon
+     ```
+* Enable them in Sphinx `conf.py` by adding `'sphinx.ext.napoleon', 'recommonmark'` in the brackets of the line 
+     ```python
+     extensions = [ ]
+     ```
 * Make sure autodoc will be able to find your Python code and import it, by uncommenting following lines in `conf.py`
-   ```python
-   import os
-   import path
-   sys.path.insert(0, os.path.abspath('.'))
-   ```
-* Your Python path is the list of directories that Python searches when it is asked to import a module. The last line above adds '.' to your Python path, which is the directory where your `conf.py` is placed (probably something like `docs/source`). But this is not where your python modules are, so you need to correct this path to indicate your modules (keep using relative paths, so that it still works on another PC). For me, this would correspond to changing this last line to `sys.path.insert(0, os.path.abspath('../../src'))`, as all my python modules are directly in my `src` directory.
+    ```python
+    import os
+    import path
+    sys.path.insert(0, os.path.abspath('.'))
+    ```
+* Your Python path is the list of directories that Python searches when it is asked to import a module. The last line above adds '.' to your Python path, which is the directory where your `conf.py` is placed (probably something like `docs/source`). But this is not where your python modules are, so you need to correct this path to indicate your modules (keep using relative paths, so that it still works on another PC). For instance, all my python modules are directly in my `src` directory, so this would correspond to changing this last line to
+    ```python
+    sys.path.insert(0, os.path.abspath('../../src'))
+    ```
 
-* Run `sphinx-apidoc`, which will generate `.rst` source files for each of your module as well as for a table of contents listing all your modules.
-`sphinx-apidoc -o source/  ../src`
-Obviously, you should replace `source/` with the relative path to your sphinx source folder (here I ran the command from `docs` directory), and `../src` with the path to the directory containing your python modules. Subsequent runs of `sphinx-apidoc` should use `-f` option, to force the overwriting of the files created by previous run (else they will not be modified).
+* Run `sphinx-apidoc`, which will generate `.rst` source files for each of your module as well as for a table of contents listing all your modules:
+    ```bash
+    sphinx-apidoc -o source/  ../src
+    ```
+    Obviously, you should replace `source/` with the relative path to your sphinx source folder (here I ran the command from `docs` directory), and `../src` with the path to the directory containing your python modules. Subsequent runs of `sphinx-apidoc` should use `-f` option, to force the overwriting of the files created by previous run (else they will not be modified).
 
 * Add `modules` to your `index.rst` toctree, so that newly created source files are added to your table of contents.
 
-* Rebuild your html documentation with `make clean; make html`
-
+* Rebuild your html documentation:
+    ```bash
+    make clean; make html
+    ```
 * Check that everything is as you expected.
 
 # Github pages
